@@ -1,0 +1,13 @@
+[
+  { "id": "python", "title": "Python et rigueur de programmation", "weight": 8, "keypoints": ["types et conversions", "boucles, fonctions, spécification (docstring)", "tests, assertions, mise au point", "modularité, paradigmes"] },
+  { "id": "recursivite", "title": "Récursivité", "weight": 8, "keypoints": ["cas de base et appel récursif", "pile d'appels", "terminaison", "récursivité vs itération"] },
+  { "id": "listes-piles-files", "title": "Listes, piles et files", "weight": 7, "keypoints": ["structures linéaires", "interface, implémentations", "piles (LIFO) et files (FIFO)", "listes chaînées"] },
+  { "id": "arbres", "title": "Arbres binaires et ABR", "weight": 9, "keypoints": ["vocabulaire (racine, feuille, hauteur)", "parcours en profondeur (préfixe, infixe, suffixe) et en largeur", "arbres binaires de recherche", "implémentation avec classes"] },
+  { "id": "graphes", "title": "Graphes", "weight": 8, "keypoints": ["listes d'adjacence, matrices d'adjacence", "parcours en largeur et en profondeur", "détection de cycle, chemins", "graphes orientés et pondérés"] },
+  { "id": "algorithmique", "title": "Algorithmique : diviser pour régner, programmation dynamique", "weight": 9, "keypoints": ["tri fusion, tri rapide", "recherche dichotomique", "programmation dynamique (mémoïsation)", "recherche textuelle (Boyer-Moore)", "algorithmes gloutons"] },
+  { "id": "complexite", "title": "Complexité et tris", "weight": 6, "keypoints": ["complexité en temps", "tris par insertion, sélection", "ordres de grandeur O(n), O(n log n), O(n²)", "preuve de terminaison, invariants de boucle"] },
+  { "id": "bdd-sql", "title": "Bases de données et SQL", "weight": 9, "keypoints": ["modèle relationnel, clés primaire et étrangère", "SELECT, WHERE, JOIN, GROUP BY", "INSERT, UPDATE, DELETE", "transactions, systèmes de gestion (SGBD)", "intégrité, contraintes"] },
+  { "id": "archi-os", "title": "Architecture, systèmes d'exploitation, réseaux", "weight": 6, "keypoints": ["processus, ordonnancement, interblocage", "systèmes sur puce", "protocoles de routage (RIP, OSPF)", "sécurisation des communications (chiffrement symétrique et asymétrique, HTTPS)"] },
+  { "id": "calculabilite", "title": "Calculabilité, décidabilité, histoire de l'informatique", "weight": 3, "keypoints": ["programme comme donnée", "problème de l'arrêt", "notion de calculabilité", "grandes dates de l'informatique"] },
+  { "id": "web-js", "title": "Web : HTML, CSS, JavaScript", "weight": 3, "keypoints": ["interaction client-serveur", "requêtes HTTP, formulaires", "DOM et événements"] }
+]

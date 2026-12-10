@@ -1,0 +1,13 @@
+[
+  { "id": "suites", "title": "Suites", "weight": 9, "keypoints": ["raisonnement par récurrence", "suites arithmétiques et géométriques", "limite d'une suite, théorèmes de comparaison et des gendarmes", "suites monotones bornées, convergence", "suites définies par u(n+1)=f(u(n))"] },
+  { "id": "limites", "title": "Limites de fonctions", "weight": 7, "keypoints": ["limites en l'infini et en un point", "asymptotes", "opérations sur les limites, formes indéterminées", "croissances comparées", "comparaison et gendarmes pour les fonctions"] },
+  { "id": "continuite", "title": "Continuité", "weight": 6, "keypoints": ["continuité et dérivabilité", "théorème des valeurs intermédiaires", "cas strictement monotone, existence et unicité d'une solution", "continuité d'une composée"] },
+  { "id": "derivation", "title": "Dérivation et convexité", "weight": 9, "keypoints": ["dérivée d'une composée (u∘v)'", "dérivées usuelles avec u", "dérivée seconde", "convexité, concavité, point d'inflexion", "étude de fonctions complète"] },
+  { "id": "logarithme", "title": "Logarithme népérien", "weight": 8, "keypoints": ["définition comme réciproque de exp", "propriétés algébriques ln(ab), ln(a/b), ln(a^n)", "dérivée de ln(u)", "équations et inéquations avec ln", "limites et croissances comparées"] },
+  { "id": "trigo", "title": "Fonctions sinus et cosinus", "weight": 3, "keypoints": ["parité et périodicité", "dérivées de sin et cos", "étude de fonctions trigonométriques", "limite sin(x)/x en 0"] },
+  { "id": "primitives", "title": "Primitives et équations différentielles", "weight": 6, "keypoints": ["primitives des fonctions usuelles", "y'=ay et y'=ay+b", "conditions initiales", "primitives de u'e^u, u'/u, u'u^n"] },
+  { "id": "integrale", "title": "Calcul intégral", "weight": 7, "keypoints": ["intégrale et aire", "linéarité, Chasles, positivité", "intégration par parties", "valeur moyenne", "calcul d'aires entre courbes"] },
+  { "id": "denombrement", "title": "Dénombrement", "weight": 4, "keypoints": ["principe multiplicatif, arrangements, permutations", "combinaisons (n parmi k)", "triangle de Pascal, formule du binôme", "p-listes, parties d'un ensemble"] },
+  { "id": "probabilites", "title": "Probabilités", "weight": 10, "keypoints": ["probabilités conditionnelles, arbres pondérés", "formule des probabilités totales", "indépendance", "loi binomiale, espérance, variance", "somme de variables aléatoires", "inégalité de Bienaymé-Tchebychev, loi des grands nombres"] },
+  { "id": "geometrie", "title": "Géométrie dans l'espace", "weight": 9, "keypoints": ["vecteurs, droites et plans de l'espace", "produit scalaire, orthogonalité", "représentations paramétriques de droites", "équations cartésiennes de plans", "distances, intersections"] }
+]

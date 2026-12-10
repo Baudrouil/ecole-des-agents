@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+data/*/
+!data/.gitkeep
+cours/*/*
+!cours/*/.gitkeep
+
+# Ton vrai profil d’élève reste sur ton Mac
+teachers/_eleve.local.md

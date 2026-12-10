@@ -1,0 +1,11 @@
+[
+  { "id": "diagnostic-niveau", "title": "Level check (CEFR)", "weight": 5, "keypoints": ["reading", "listening", "grammar accuracy", "vocabulary range"] },
+  { "id": "vocab-tech", "title": "Tech vocabulary", "weight": 9, "keypoints": ["software, AI, startups", "debugging, deployment, product", "describing a system", "explaining code to non-technical people"] },
+  { "id": "vocab-business", "title": "Business vocabulary", "weight": 8, "keypoints": ["funding, revenue, customers", "meetings and negotiation", "metrics and growth", "pitch vocabulary"] },
+  { "id": "pitch", "title": "Pitching a project", "weight": 9, "keypoints": ["problem / solution / market / traction", "structure and signposting", "handling investor questions", "30-second and 3-minute versions"] },
+  { "id": "interview", "title": "Job and school interviews", "weight": 8, "keypoints": ["tell me about yourself", "strengths, weaknesses, projects", "behavioural questions (STAR)", "asking good questions"] },
+  { "id": "ecrit-pro", "title": "Professional writing", "weight": 7, "keypoints": ["emails, cover letters, applications", "tone and register", "README and documentation", "personal statement for US schools"] },
+  { "id": "grammaire", "title": "Grammar that matters", "weight": 8, "keypoints": ["tenses (present perfect vs past simple)", "conditionals", "modals", "articles and prepositions", "reported speech"] },
+  { "id": "oral", "title": "Speaking fluency and listening", "weight": 8, "keypoints": ["pronunciation and rhythm", "fillers and recovery phrases", "understanding fast speech", "small talk"] },
+  { "id": "culture-usa", "title": "US culture and study abroad", "weight": 4, "keypoints": ["US university system and applications", "workplace culture", "visas basics", "networking"] }
+]
